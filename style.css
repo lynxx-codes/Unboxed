@@ -23,7 +23,7 @@
   --nav-h: 76px;
 
   /* How visible the big photo behind the main heading is (0 = hidden, 1 = full) */
-  --hero-photo-opacity: 0.16;
+  --hero-photo-opacity: 0.6;
 }
 
 *, *::before, *::after{ box-sizing: border-box; }
