@@ -294,7 +294,6 @@ section, header[id]{ scroll-margin-top: var(--nav-h); }
   width: min(48vw, 620px);
   height: auto;
   opacity: var(--hero-photo-opacity);
-  filter: grayscale(1);
   pointer-events: none;
 }
 .hero-content{
