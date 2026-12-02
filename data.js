@@ -87,7 +87,7 @@ const PRODUCT_LIST = `
     5.jpg | Burberry Touch for Women | 50ml | 30000 | 
     6.jpg | Dolce & Gabbana K |  | 30000 | 
     7.jpg | Narciso Rodriguez for Her | 50ml | 30000 | 
-    8.jpg | Diesel Bad |  | 40000 | 
+    8.jpg | Diesel Bad | 50ml | 40000 | 
     9.jpg | Al Haramain Amber Oud |  | 45000 | 
     10.jpg | Marc Jacobs Decadence |  | 35000 | 
     11.jpg | Jean Paul Gaultier Scandal |  | 35000 | 
