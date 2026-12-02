@@ -97,7 +97,7 @@ const PRODUCT_LIST = `
     15.jpg | Jean Paul Gaultier Scandal | 50ml | 35000 | 
     16.jpg | Michael Kors Gorgeous | 50ml | 30000 | 
     17.jpg | Armaf Club De Nuit Precieux I | 50ml | 35000 | 
-    18.jpg | Lancôme La Vie Est Belle |  | 30000 | 
+    18.jpg | Lancôme La Vie Est Belle | 50ml | 30000 | 
     19.jpg | Armani Code Elixir |  | 40000 | 
     20.jpg | Giorgio Armani Si |  | 35000 | 
     21.jpg | Just Cavalli |  | 35000 | 
