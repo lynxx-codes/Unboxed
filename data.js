@@ -100,7 +100,7 @@ const PRODUCT_LIST = `
     18.jpg | Lancôme La Vie Est Belle | 50ml | 30000 | 
     19.jpg | Armani Code Elixir | 50ml | 40000 | 
     20.jpg | Giorgio Armani Si | 50ml | 35000 | 
-    21.jpg | Just Cavalli |  | 35000 | 
+    21.jpg | Just Cavalli | 50ml | 35000 | 
     22.jpg | Marc Jacobs Daisy Love |  | 30000 | 
     23.jpg | Emporio Armani Diamonds |  | 30000 | 
     24.jpg | Calvin Klein Eternity For Men Aromatic Essence |  | 30000 | 
