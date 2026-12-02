@@ -107,7 +107,7 @@ const PRODUCT_LIST = `
     25.jpg | Versace Crystal Noir | 50ml | 35000 | 
     26.jpg | Versace Dylan Turquoise Pour Femme | 50ml | 30000 | 
     27.jpg | L'Eau Kenzo Pour Femme | 50ml | 30000 | 
-    28.jpg | Jimmy Choo Flash |  | 30000 | 
+    28.jpg | Jimmy Choo Flash | 50ml | 30000 | 
     29.jpg | Gucci Bamboo |  | 30000 | 
     30.jpg | Elie Saab Girl of Now Forever |  | 30000 | 
     31.jpg | Bvlgari Man Wood Neroli |  | 30000 | 
