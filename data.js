@@ -104,7 +104,7 @@ const PRODUCT_LIST = `
     22.jpg | Marc Jacobs Daisy Love | 50ml | 30000 | 
     23.jpg | Emporio Armani Diamonds | 50ml | 30000 | 
     24.jpg | Calvin Klein Eternity For Men Aromatic Essence | 50ml | 30000 | 
-    25.jpg | Versace Crystal Noir |  | 35000 | 
+    25.jpg | Versace Crystal Noir | 50ml | 35000 | 
     26.jpg | Versace Dylan Turquoise Pour Femme |  | 30000 | 
     27.jpg | L'Eau Kenzo Pour Femme |  | 30000 | 
     28.jpg | Jimmy Choo Flash |  | 30000 | 
