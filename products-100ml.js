@@ -1,5 +1,5 @@
 /* =====================================================================
-   UNBOXED by terdòô  —  products-100ml.j
+   UNBOXED by terdòô  —  products-100ml.js
 
    This file is loaded automatically by script.js. You do NOT need to
    change data.js or index.html for these products to appear.
