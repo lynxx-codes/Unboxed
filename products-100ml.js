@@ -1,6 +1,5 @@
 /* =====================================================================
-   UNBOXED by terdòô  —  products-100ml.js
-   The client's price list (WhatsApp, 7 & 8 December), already typed in.
+   UNBOXED by terdòô  —  products-100ml.j
 
    This file is loaded automatically by script.js. You do NOT need to
    change data.js or index.html for these products to appear.
