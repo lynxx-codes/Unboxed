@@ -550,7 +550,7 @@
     loadMoreBtn.addEventListener("click", () => addBatch(false));
 
     applyFilters();
-  }
+  }*/
 
   /* ---------------- 7. Photo viewer ---------------- */
 
