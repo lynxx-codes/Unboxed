@@ -485,7 +485,7 @@
   }
 
   // Filter buttons: "All" plus the sizes listed in data.js → filterSizes (50ml, 100ml)
-  function buildSizeChips() {
+ /* function buildSizeChips() {
     const wanted = Array.isArray(SET.filterSizes) ? SET.filterSizes : ["50ml", "100ml"];
     const sizes = wanted.filter((s) => {
       const k = sizeKey(s);
