@@ -54,7 +54,7 @@ const SETTINGS = {
   // The filter buttons above the products. They match what you type in the
   // Size column below (so a product with size "50ml" appears under the 50ml button).
   // Spaces and capitals don't matter: "100 ML" counts as 100ml.
- /* filterSizes: ["50ml", "100ml"],
+ /* filterSizes: ["50ml", "100ml"],*/
 
   // How many products appear before the "Load more" button
   batchSize: 30
